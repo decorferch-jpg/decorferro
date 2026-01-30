@@ -1,0 +1,290 @@
+/* ==== RESET SIMPLES ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* VARIÁVEIS */
+:root {
+  --brand-green: #155d3f;
+}
+/* ============================= */
+/* NAVBAR — BASE LIMPA */
+/* ============================= */
+
+:root {
+  --brand-green: #155d3f;
+}
+
+/* Navbar fixa */
+#mainNavbar {
+  background: var(--brand-green);
+  height: 72px;
+}
+
+/* Container interno */
+#mainNavbar .container,
+#mainNavbar .container-fluid {
+  height: 100%;
+}
+
+/* Collapse */
+#navCollapse {
+  height: 100%;
+}
+
+/* Lista */
+#navCollapse .navbar-nav {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  gap: 8px;
+}
+
+/* Item */
+#navCollapse .nav-item {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+/* Links (texto + carrinho) */
+#navCollapse .nav-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 14px;
+  color: #fff !important;
+  line-height: 1;
+}
+
+/* Hover */
+#navCollapse .nav-link:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* ============================= */
+/* CARRINHO */
+/* ============================= */
+
+#cartIcon {
+  position: relative;
+  padding: 0 12px;
+}
+
+#cartIcon img {
+  display: block;
+  width: 26px;
+  height: 26px;
+}
+
+/* Contador */
+#cartCount {
+  position: absolute;
+  top: 10px;
+  right: 6px;
+  background: red;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* ============================= */
+/* TOGGLER */
+/* ============================= */
+
+.navbar-toggler {
+  border-color: rgba(255,255,255,0.3);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ============================= */
+/* AJUSTE BODY (navbar fixa) */
+/* ============================= */
+
+
+
+/* ============================= */
+/* MOBILE */
+/* ============================= */
+
+@media (max-width: 991px) {
+  body {
+    padding-top: 64px;
+  }
+
+  #mainNavbar {
+    height: auto;
+  }
+
+  #navCollapse .nav-link {
+    height: auto;
+    padding: 12px 14px;
+  }
+}
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+.site-footer {
+  background: #155d3f;
+  color: #fff;
+  padding: 24px 0;
+  margin-top: 48px;
+  text-align: center;
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+  .site-footer {
+  background: #155d3f;
+  color: #fff;
+  padding: 24px 0;
+  margin-top: 48px;
+  text-align: center;
+  }
+}
+#mainCarousel .carousel-caption h5 {
+  font-size: 31px; /* ajuste fino, pode testar 32–36 */
+  text-shadow:
+    -0.5px -0.5px 0 #000,
+     0.5px -0.5px 0 #000,
+    -0.5px  0.5px 0 #000,
+     0.5px  0.5px 0 #000;
+}
+
+#mainCarousel .carousel-caption p {
+  font-size: 16px; /* antes geralmente fica em 14–16 */
+  text-shadow:
+    -0.5px -0.5px 0 #000,
+     0.5px -0.5px 0 #000,
+    -0.5px  0.5px 0 #000,
+     0.5px  0.5px 0 #000;
+}
+
+#mainCarousel .btn,
+#mainCarousel .btn-primary {
+  background: #2b2b2b !important;
+  border-color: #2b2b2b !important;
+  color: #fff;
+}
+
+#mainCarousel .btn:hover,
+#mainCarousel .btn-primary:hover {
+  background: #1f1f1f !important;
+  border-color: #1f1f1f !important;
+}
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+#mainCarousel .carousel-caption h5,
+#mainCarousel .carousel-caption h2,
+.login-container h1 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.5px;
+}
+/* ============================= */
+/* CONTATO */
+/* ============================= */
+
+section.container {
+  background: #f4f7f6;
+  border-radius: 16px;
+  padding: 48px;
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-top: 40px;
+  padding: 0px 60px;
+}
+
+.card-contato {
+  background: #fff;
+  border-radius: 16px;
+  padding: 36px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  border: 1px solid rgba(21,93,63,0.12);
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-contato input,
+.form-contato textarea {
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(21,93,63,0.25);
+  font-size: 15px;
+  transition: all .2s ease;
+}
+
+.form-contato input:focus,
+.form-contato textarea:focus {
+  outline: none;
+  border-color: #155d3f;
+  box-shadow: 0 0 0 2px rgba(21,93,63,0.15);
+}
+
+.btn-enviar {
+  margin-top: 8px;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  background: #155d3f;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all .2s ease;
+}
+
+.btn-enviar:hover {
+  background: #0f4630;
+  transform: translateY(-1px);
+}
+
+.info-contato h3 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 16px;
+}
+
+.info-contato {
+  padding-top: 12px;
+}
+
+.email {
+  color: #155d3f;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.email:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 991px) {
+  .contato-grid {
+    grid-template-columns: 1fr;
+  }
+
+  section.container {
+    padding: 32px 20px;
+  }
+}
+body {
+  padding-top: 72px; /* mesma altura da navbar */
+}
